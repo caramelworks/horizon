@@ -1,0 +1,9 @@
+{
+  "name": "caramel/horizon",
+  "version": "0.1.0",
+  "description": "Queue monitoring dashboard for Caramel — C++ port of Laravel Horizon",
+  "require": {},
+  "providers": ["caramel::horizon::HorizonServiceProvider"],
+  "config": "config.hpp",
+  "migrations": []
+}
